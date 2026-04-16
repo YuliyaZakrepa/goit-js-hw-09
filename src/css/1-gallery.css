@@ -12,8 +12,6 @@ ul {
 }
 .gallery-section {
   margin: 24px auto;
-  width: 1152px;
-  padding: 12px;
 }
 .gallery {
   display: flex;
@@ -29,7 +27,4 @@ ul {
   height: 100%;
   display: block;
   object-fit: cover;
-}
-.basicLightbox {
-  background-color: rgba(46, 47, 66, 0.8);
 }
